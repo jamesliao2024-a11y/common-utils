@@ -1,0 +1,237 @@
+{
+    "common": {
+        "copy": "复制",
+        "copyResult": "复制结果",
+        "copyAll": "复制全部",
+        "copyText": "复制文本",
+        "copied": "已复制",
+        "copiedAll": "已复制全部",
+        "copiedText": "已复制文本",
+        "copiedToClipboard": "已复制到剪贴板",
+        "copyFailed": "复制失败",
+        "clear": "清空",
+        "download": "下载",
+        "downloadPng": "下载 PNG",
+        "swap": "交换",
+        "retry": "重试",
+        "generate": "生成",
+        "convert": "转换",
+        "compare": "对比",
+        "format": "FORMAT",
+        "encode": "编码",
+        "decode": "解码",
+        "input": "输入",
+        "output": "输出",
+        "rawInput": "RAW INPUT",
+        "formattedOutput": "FORMATTED OUTPUT",
+        "characters": "Characters",
+        "validJson": "✅ Valid JSON",
+        "invalidJson": "❌ Invalid",
+        "invalidJsonMsg": "JSON 格式无效",
+        "conversionFailed": "⚠ 转换失败",
+        "selectTool": "请从左侧选择一个工具",
+        "toolNotFound": "工具未找到",
+        "home": "首页",
+        "backHome": "返回首页",
+        "indent": "缩进：",
+        "spaces": "空格",
+        "compress": "压缩",
+        "uppercase": "大写",
+        "originalText": "原始文本",
+        "outputWillShow": "输出将在此显示...",
+        "lightTheme": "浅色模式",
+        "darkTheme": "深色模式"
+    },
+    "sidebar": {
+        "searchPlaceholder": "搜索工具... ⌘K",
+        "searchInputPlaceholder": "输入搜索关键词...",
+        "noResults": "未找到匹配的工具",
+        "navLabel": "工具分类导航"
+    },
+    "toolList": {
+        "favorites": "收藏",
+        "recent": "最近使用"
+    },
+    "error": {
+        "loadFailed": "组件加载失败",
+        "unknownError": "未知错误"
+    },
+    "categories": {
+        "format": "格式化",
+        "encode": "编解码",
+        "convert": "转换",
+        "time": "时间工具",
+        "code": "代码实验室",
+        "text": "文本处理",
+        "generate": "生成器"
+    },
+    "tools": {
+        "json": {
+            "name": "JSON 处理器",
+            "description": "格式化、压缩、校验 JSON 数据",
+            "descLong": "格式化、压缩、校验 JSON 数据结构"
+        },
+        "uuid": {
+            "name": "UUID / ULID 生成器",
+            "description": "批量生成 UUID v4 与 ULID",
+            "descLong": "批量生成唯一标识符",
+            "count": "数量：{{count}}"
+        },
+        "markdown": {
+            "name": "Markdown 预览",
+            "description": "Markdown 实时编辑与预览",
+            "inputLabel": "Markdown 输入",
+            "previewLabel": "预览"
+        },
+        "qrcode": {
+            "name": "二维码生成器",
+            "description": "文本或链接生成二维码",
+            "contentLabel": "内容",
+            "contentPlaceholder": "输入文本或 URL...",
+            "size": "尺寸：{{size}}px"
+        },
+        "base64": {
+            "name": "Base64 编解码",
+            "description": "Base64 编码与解码转换",
+            "inputLabel": "原始文本　　{{count}} 字符",
+            "outputLabel": "BASE64 输出",
+            "inputPlaceholder": "输入要编码的文本..."
+        },
+        "url": {
+            "name": "URL 编解码",
+            "description": "URL 编码与解码转换",
+            "outputLabel": "URL 输出",
+            "inputPlaceholder": "输入 URL 文本..."
+        },
+        "hash": {
+            "name": "哈希生成器",
+            "description": "MD5、SHA-1、SHA-256、SHA-512 哈希计算",
+            "descLong": "MD5、SHA-1、SHA-256、SHA-512",
+            "inputPlaceholder": "输入要计算哈希的文本..."
+        },
+        "unicode": {
+            "name": "Unicode 编解码",
+            "description": "\\u4f60\\u597d ↔ 你好",
+            "encodePlaceholder": "输入中文文本...",
+            "decodePlaceholder": "输入 \\\\uXXXX 序列..."
+        },
+        "html-entity": {
+            "name": "HTML 实体编解码",
+            "description": "HTML 实体字符转换",
+            "inputPlaceholder": "输入文本..."
+        },
+        "color": {
+            "name": "颜色转换器",
+            "description": "HEX ↔ RGB ↔ HSL 颜色互转",
+            "invalid": "无效"
+        },
+        "csv-json": {
+            "name": "CSV ↔ JSON",
+            "description": "CSV 与 JSON 格式互转",
+            "needTwoLines": "至少需要两行（标题 + 数据）",
+            "needJsonArray": "需要 JSON 数组",
+            "convertFailed": "⚠ 转换失败，请检查输入格式"
+        },
+        "radix": {
+            "name": "进制转换器",
+            "description": "2 / 8 / 10 / 16 进制互转",
+            "inputLabel": "输入数值",
+            "baseLabel": "进制",
+            "binary": "二进制 (BIN)",
+            "octal": "八进制 (OCT)",
+            "decimal": "十进制 (DEC)",
+            "hex": "十六进制 (HEX)"
+        },
+        "case": {
+            "name": "大小写转换",
+            "description": "camelCase ↔ snake_case ↔ PascalCase ↔ kebab-case",
+            "inputLabel": "输入标识符",
+            "inputPlaceholder": "hello world 或 helloWorld 或 hello_world"
+        },
+        "timestamp": {
+            "name": "时间戳转换",
+            "description": "Unix 时间戳与可读时间互转",
+            "tzLabel": "时区选择",
+            "systemTz": "系统时区",
+            "currentTs": "当前时间戳 (实时)",
+            "copyTs": "复制时间戳",
+            "tsToDate": "时间戳 → 日期",
+            "dateToTs": "日期 → 时间戳",
+            "tsPlaceholder": "输入 Unix 时间戳...",
+            "invalidTs": "无效时间戳",
+            "invalidDate": "无效日期"
+        },
+        "regex": {
+            "name": "正则表达式测试",
+            "description": "实时匹配与调试正则表达式",
+            "patternPlaceholder": "输入正则表达式...",
+            "testText": "测试文本",
+            "testPlaceholder": "输入测试文本...",
+            "matchResults": "匹配结果 ({{count}} 个)",
+            "groups": "组: {{groups}}",
+            "invalidRegex": "非法正则"
+        },
+        "jwt": {
+            "name": "JWT 解码器",
+            "description": "解码并查看 JWT Token 内容",
+            "securityTip": "此工具仅在浏览器本地运行，不会上传您的 Token",
+            "tokenLabel": "JWT Token",
+            "tokenPlaceholder": "粘贴 JWT Token...",
+            "invalidJwt": "非合法的 JWT Token",
+            "invalidJwtParts": "非合法的 JWT Token（应包含 3 部分）",
+            "expired": "已过期 {{time}}",
+            "expiresIn": "{{time}}后过期",
+            "hours": "小时",
+            "minutes": "分钟"
+        },
+        "diff": {
+            "name": "文本 Diff 对比",
+            "description": "对比两段文本的差异",
+            "originalText": "原始文本",
+            "modifiedText": "修改后文本",
+            "originalPlaceholder": "输入原始文本...",
+            "modifiedPlaceholder": "输入修改后文本..."
+        },
+        "text-stats": {
+            "name": "字符串统计",
+            "description": "字数 / 字符数 / 行数 / 字节数",
+            "chars": "字符数",
+            "charsNoSpace": "字符(无空格)",
+            "words": "单词数",
+            "lines": "行数",
+            "sentences": "句子数",
+            "bytes": "字节数",
+            "placeholder": "粘贴或输入文本进行统计..."
+        },
+        "text-sort": {
+            "name": "文本排序与去重",
+            "description": "多行文本排序、去重、洗牌",
+            "asc": "升序",
+            "desc": "降序",
+            "dedupe": "去重",
+            "shuffle": "洗牌",
+            "reverse": "反转",
+            "inputLabel": "输入（每行一项）",
+            "inputPlaceholder": "每行一个条目...",
+            "outputLabel": "输出（{{count}} 行）"
+        },
+        "password": {
+            "name": "随机密码生成",
+            "description": "可配长度、字符集的安全密码",
+            "length": "长度：{{length}}",
+            "lower": "小写 a-z",
+            "upper": "大写 A-Z",
+            "digits": "数字 0-9",
+            "symbols": "符号 !@#$",
+            "generateN": "生成 5 个密码"
+        },
+        "lorem": {
+            "name": "Lorem Ipsum 生成",
+            "description": "占位文本 / 假文生成",
+            "count": "数量：{{count}}",
+            "paragraphs": "段落",
+            "sentences": "句子",
+            "words": "单词"
+        }
+    }
+}

@@ -1,0 +1,237 @@
+{
+    "common": {
+        "copy": "Copy",
+        "copyResult": "Copy Result",
+        "copyAll": "Copy All",
+        "copyText": "Copy Text",
+        "copied": "Copied",
+        "copiedAll": "All Copied",
+        "copiedText": "Text Copied",
+        "copiedToClipboard": "Copied to clipboard",
+        "copyFailed": "Copy failed",
+        "clear": "Clear",
+        "download": "Download",
+        "downloadPng": "Download PNG",
+        "swap": "Swap",
+        "retry": "Retry",
+        "generate": "Generate",
+        "convert": "Convert",
+        "compare": "Compare",
+        "format": "FORMAT",
+        "encode": "Encode",
+        "decode": "Decode",
+        "input": "Input",
+        "output": "Output",
+        "rawInput": "RAW INPUT",
+        "formattedOutput": "FORMATTED OUTPUT",
+        "characters": "Characters",
+        "validJson": "✅ Valid JSON",
+        "invalidJson": "❌ Invalid",
+        "invalidJsonMsg": "Invalid JSON format",
+        "conversionFailed": "⚠ Conversion failed",
+        "selectTool": "Select a tool from the sidebar",
+        "toolNotFound": "Tool not found",
+        "home": "Home",
+        "backHome": "Back to home",
+        "indent": "Indent:",
+        "spaces": "Spaces",
+        "compress": "Minify",
+        "uppercase": "Uppercase",
+        "originalText": "Original Text",
+        "outputWillShow": "Output will appear here...",
+        "lightTheme": "Light Mode",
+        "darkTheme": "Dark Mode"
+    },
+    "sidebar": {
+        "searchPlaceholder": "Search tools... ⌘K",
+        "searchInputPlaceholder": "Type to search...",
+        "noResults": "No matching tools found",
+        "navLabel": "Tool category navigation"
+    },
+    "toolList": {
+        "favorites": "Favorites",
+        "recent": "Recent"
+    },
+    "error": {
+        "loadFailed": "Component failed to load",
+        "unknownError": "Unknown error"
+    },
+    "categories": {
+        "format": "Format",
+        "encode": "Encode / Decode",
+        "convert": "Convert",
+        "time": "Time Tools",
+        "code": "Code Lab",
+        "text": "Text Processing",
+        "generate": "Generator"
+    },
+    "tools": {
+        "json": {
+            "name": "JSON Processor",
+            "description": "Format, minify, validate JSON data",
+            "descLong": "Format, minify and validate JSON data structures"
+        },
+        "uuid": {
+            "name": "UUID / ULID Generator",
+            "description": "Batch generate UUID v4 and ULID",
+            "descLong": "Batch generate unique identifiers",
+            "count": "Count: {{count}}"
+        },
+        "markdown": {
+            "name": "Markdown Preview",
+            "description": "Markdown live editing and preview",
+            "inputLabel": "Markdown Input",
+            "previewLabel": "Preview"
+        },
+        "qrcode": {
+            "name": "QR Code Generator",
+            "description": "Generate QR code from text or URL",
+            "contentLabel": "Content",
+            "contentPlaceholder": "Enter text or URL...",
+            "size": "Size: {{size}}px"
+        },
+        "base64": {
+            "name": "Base64 Codec",
+            "description": "Base64 encoding and decoding",
+            "inputLabel": "Original Text　　{{count}} chars",
+            "outputLabel": "BASE64 Output",
+            "inputPlaceholder": "Enter text to encode..."
+        },
+        "url": {
+            "name": "URL Codec",
+            "description": "URL encoding and decoding",
+            "outputLabel": "URL Output",
+            "inputPlaceholder": "Enter URL text..."
+        },
+        "hash": {
+            "name": "Hash Generator",
+            "description": "MD5, SHA-1, SHA-256, SHA-512 hash computation",
+            "descLong": "MD5, SHA-1, SHA-256, SHA-512",
+            "inputPlaceholder": "Enter text to compute hash..."
+        },
+        "unicode": {
+            "name": "Unicode Codec",
+            "description": "\\u4f60\\u597d ↔ 你好",
+            "encodePlaceholder": "Enter text...",
+            "decodePlaceholder": "Enter \\\\uXXXX sequences..."
+        },
+        "html-entity": {
+            "name": "HTML Entity Codec",
+            "description": "HTML entity character conversion",
+            "inputPlaceholder": "Enter text..."
+        },
+        "color": {
+            "name": "Color Converter",
+            "description": "HEX ↔ RGB ↔ HSL color conversion",
+            "invalid": "Invalid"
+        },
+        "csv-json": {
+            "name": "CSV ↔ JSON",
+            "description": "CSV and JSON format conversion",
+            "needTwoLines": "At least two lines required (header + data)",
+            "needJsonArray": "JSON array required",
+            "convertFailed": "⚠ Conversion failed, check input format"
+        },
+        "radix": {
+            "name": "Radix Converter",
+            "description": "Base 2 / 8 / 10 / 16 conversion",
+            "inputLabel": "Input Value",
+            "baseLabel": "Base",
+            "binary": "Binary (BIN)",
+            "octal": "Octal (OCT)",
+            "decimal": "Decimal (DEC)",
+            "hex": "Hexadecimal (HEX)"
+        },
+        "case": {
+            "name": "Case Converter",
+            "description": "camelCase ↔ snake_case ↔ PascalCase ↔ kebab-case",
+            "inputLabel": "Enter identifier",
+            "inputPlaceholder": "hello world or helloWorld or hello_world"
+        },
+        "timestamp": {
+            "name": "Timestamp Converter",
+            "description": "Unix timestamp and readable time conversion",
+            "tzLabel": "Timezone",
+            "systemTz": "System Timezone",
+            "currentTs": "Current Timestamp (Live)",
+            "copyTs": "Copy timestamp",
+            "tsToDate": "Timestamp → Date",
+            "dateToTs": "Date → Timestamp",
+            "tsPlaceholder": "Enter Unix timestamp...",
+            "invalidTs": "Invalid timestamp",
+            "invalidDate": "Invalid date"
+        },
+        "regex": {
+            "name": "Regex Tester",
+            "description": "Real-time regex matching and debugging",
+            "patternPlaceholder": "Enter regular expression...",
+            "testText": "Test Text",
+            "testPlaceholder": "Enter test text...",
+            "matchResults": "Match Results ({{count}})",
+            "groups": "Groups: {{groups}}",
+            "invalidRegex": "Invalid regex"
+        },
+        "jwt": {
+            "name": "JWT Decoder",
+            "description": "Decode and view JWT Token contents",
+            "securityTip": "This tool runs entirely in your browser. Your token is never uploaded.",
+            "tokenLabel": "JWT Token",
+            "tokenPlaceholder": "Paste JWT Token...",
+            "invalidJwt": "Invalid JWT Token",
+            "invalidJwtParts": "Invalid JWT Token (should contain 3 parts)",
+            "expired": "Expired {{time}} ago",
+            "expiresIn": "Expires in {{time}}",
+            "hours": "hours",
+            "minutes": "minutes"
+        },
+        "diff": {
+            "name": "Text Diff",
+            "description": "Compare differences between two texts",
+            "originalText": "Original Text",
+            "modifiedText": "Modified Text",
+            "originalPlaceholder": "Enter original text...",
+            "modifiedPlaceholder": "Enter modified text..."
+        },
+        "text-stats": {
+            "name": "Text Statistics",
+            "description": "Words / Characters / Lines / Bytes",
+            "chars": "Characters",
+            "charsNoSpace": "Chars (no space)",
+            "words": "Words",
+            "lines": "Lines",
+            "sentences": "Sentences",
+            "bytes": "Bytes",
+            "placeholder": "Paste or enter text to analyze..."
+        },
+        "text-sort": {
+            "name": "Text Sort & Dedupe",
+            "description": "Sort, deduplicate, and shuffle lines",
+            "asc": "A→Z",
+            "desc": "Z→A",
+            "dedupe": "Dedupe",
+            "shuffle": "Shuffle",
+            "reverse": "Reverse",
+            "inputLabel": "Input (one per line)",
+            "inputPlaceholder": "One entry per line...",
+            "outputLabel": "Output ({{count}} lines)"
+        },
+        "password": {
+            "name": "Password Generator",
+            "description": "Configurable length and charset secure passwords",
+            "length": "Length: {{length}}",
+            "lower": "Lowercase a-z",
+            "upper": "Uppercase A-Z",
+            "digits": "Digits 0-9",
+            "symbols": "Symbols !@#$",
+            "generateN": "Generate 5 passwords"
+        },
+        "lorem": {
+            "name": "Lorem Ipsum Generator",
+            "description": "Placeholder / dummy text generation",
+            "count": "Count: {{count}}",
+            "paragraphs": "Paragraphs",
+            "sentences": "Sentences",
+            "words": "Words"
+        }
+    }
+}
